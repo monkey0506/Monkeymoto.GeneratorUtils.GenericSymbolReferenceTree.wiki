@@ -12,9 +12,9 @@ public readonly struct GenericSymbolWithSyntax
 
 | | |
 |----|----|
-| [GenericSymbolWithSyntax(IMethodSymbol, IdentifierNameSyntax)](GenericSymbolWithSyntax.GenericSymbolWithSyntax-IMethodSymbol-IdentifierNameSyntax) | Initializes a new instance of the **GenericSymbolWithSyntax** class with the specified symbol and syntax. |
-| [GenericSymbolWithSyntax(IMethodSymbol, InvocationExpressionSyntax)](GenericSymbolWithSyntax.GenericSymbolWithSyntax-IMethodSymbol-InvocationExpressionSyntax) | Initializes a new instance of the **GenericSymbolWithSyntax** class with the specified symbol and syntax. |
-| [GenericSymbolWithSyntax(INamedTypeSymbol, GenericNameSyntax)](GenericSymbolWithSyntax.GenericSymbolWithSyntax-INamedTypeSymbol-GenericNameSyntax) | Initializes a new instance of the **GenericSymbolWithSyntax** class with the specified symbol and syntax. |
+| [GenericSymbolWithSyntax(IMethodSymbol, IdentifierNameSyntax)](GenericSymbolWithSyntax-Constructors) | Initializes a new instance of the **GenericSymbolWithSyntax** class with the specified symbol and syntax. |
+| [GenericSymbolWithSyntax(IMethodSymbol, InvocationExpressionSyntax)](GenericSymbolWithSyntax-Constructors) | Initializes a new instance of the **GenericSymbolWithSyntax** class with the specified symbol and syntax. |
+| [GenericSymbolWithSyntax(INamedTypeSymbol, GenericNameSyntax)](GenericSymbolWithSyntax-Constructors) | Initializes a new instance of the **GenericSymbolWithSyntax** class with the specified symbol and syntax. |
 
 ## Fields
 
