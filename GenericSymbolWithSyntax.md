@@ -29,4 +29,4 @@ public readonly struct GenericSymbolWithSyntax
 
 | | |
 |----|----|
-| [FromSyntaxNode](GenericSymbolWithSyntax.FromSyntaxNode) | Gets a new instance representing the given syntax node and its associated generic symbol. |
+| [FromSyntaxNode(SyntaxNode, SemanticModel, CancellationToken)](GenericSymbolWithSyntax.FromSyntaxNode) | Gets a new instance representing the given syntax node and its associated generic symbol. |
