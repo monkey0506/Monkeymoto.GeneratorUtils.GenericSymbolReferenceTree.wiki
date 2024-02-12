@@ -8,7 +8,7 @@ Gets a new instance representing the given syntax node and its associated generi
 public static GenericSymbolWithSyntax? FromSyntaxNode(SyntaxNode syntaxNode, SemanticModel semanticModel, CancellationToken cancellationToken)
 ````
 
-### Parameters
+## Parameters
 
 **`syntaxNode`** [SyntaxNode](https://learn.microsoft.com/en-us/dotnet/api/microsoft.codeanalysis.syntaxnode)<br/>
 The syntax node to associate with a generic symbol
@@ -19,7 +19,7 @@ The [SemanticModel](https://learn.microsoft.com/en-us/dotnet/api/microsoft.codea
 **`cancellationToken`** [CancellationToken](https://learn.microsoft.com/en-us/dotnet/api/system.threading.cancellationtoken)<br/>
 The [CancellationToken](https://learn.microsoft.com/en-us/dotnet/api/system.threading.cancellationtoken) that will be observed while retrieving symbolic info from the `semanticModel`.
 
-### Returns
+## Returns
 
 [GenericSymbolWithSyntax](GenericSymbolWithSyntax)?
 
