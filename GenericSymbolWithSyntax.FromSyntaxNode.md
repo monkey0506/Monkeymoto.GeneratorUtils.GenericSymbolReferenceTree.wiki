@@ -19,4 +19,6 @@ The [CancellationToken](https://learn.microsoft.com/en-us/dotnet/api/system.thre
 
 ### Returns
 
+[GenericSymbolWithSyntax](GenericSymbolWithSyntax)?
+
 `null`, if `semanticModel` does not resolve `syntaxNode` to a generic symbol or the symbol is the [original symbol definition](https://learn.microsoft.com/en-us/dotnet/api/microsoft.codeanalysis.isymbol.originaldefinition); otherwise, the new instance.
