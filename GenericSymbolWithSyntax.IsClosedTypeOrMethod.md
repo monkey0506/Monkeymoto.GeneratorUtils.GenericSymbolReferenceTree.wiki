@@ -14,4 +14,6 @@ public readonly bool IsClosedTypeOrMethod
 
 ## Returns
 
+[bool](https://learn.microsoft.com/en-us/dotnet/api/system.boolean)
+
 `true` if [Symbol](GenericSymbolWithSyntax.Symbol) has no unsubstituted type arguments; otherwise, `false`.
