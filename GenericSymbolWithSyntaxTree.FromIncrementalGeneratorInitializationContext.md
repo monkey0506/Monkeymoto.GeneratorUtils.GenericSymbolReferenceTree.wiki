@@ -8,12 +8,12 @@ Creates a new tree from an incremental generator initialization context.
 public static IncrementalValueProvider<GenericSymbolWithSyntaxTree> FromIncrementalGeneratorInitializationContext(IncrementalGeneratorInitializationContext context)
 ````
 
-### Parameters
+## Parameters
 
 **`context`** [IncrementalGeneratorInitializationContext](https://learn.microsoft.com/en-us/dotnet/api/microsoft.codeanalysis.incrementalgeneratorinitializationcontext)<br/>
 The context used to create the new tree.
 
-### Returns
+## Returns
 
 [IncrementalValueProvider](https://learn.microsoft.com/en-us/dotnet/api/microsoft.codeanalysis.incrementalvalueprovider-1)<[GenericSymbolWithSyntaxTree](GenericSymbolWithSyntaxTree)>
 
