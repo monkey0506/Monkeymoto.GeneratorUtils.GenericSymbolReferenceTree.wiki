@@ -8,7 +8,7 @@ Returns a collection which represents the closed generic symbols associated with
 public IEnumerable<GenericSymbolWithSyntax> GetBranch(GenericSymbolWithSyntax symbolWithSyntax, CancellationToken cancellationToken)
 ````
 
-### Parameters
+## Parameters
 
 **`symbolWithSyntax`** [GenericSymbolWithSyntax](GenericSymbolWithSyntax)<br/>
 The generic symbol and syntax node to find in the tree.
@@ -16,7 +16,7 @@ The generic symbol and syntax node to find in the tree.
 **`cancellationToken`** [CancellationToken](https://learn.microsoft.com/en-us/dotnet/api/system.threading.cancellationtoken)<br/>
 The [CancellationToken](https://learn.microsoft.com/en-us/dotnet/api/system.threading.cancellationtoken) that will be observed while searching the tree.
 
-### Returns
+## Returns
 
 [IEnumerable](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<[GenericSymbolWithSyntax](GenericSymbolWithSyntax)>
 
