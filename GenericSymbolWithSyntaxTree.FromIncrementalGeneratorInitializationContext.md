@@ -15,4 +15,6 @@ The context used to create the new tree.
 
 ### Returns
 
+[IncrementalValueProvider](https://learn.microsoft.com/en-us/dotnet/api/microsoft.codeanalysis.incrementalvalueprovider-1)<[GenericSymbolWithSyntaxTree](GenericSymbolWithSyntaxTree)>
+
 An [IncrementalValueProvider](https://learn.microsoft.com/en-us/dotnet/api/microsoft.codeanalysis.incrementalvalueprovider-1)<[GenericSymbolWithSyntaxTree](GenericSymbolWithSyntaxTree)> which provides the newly created tree.
