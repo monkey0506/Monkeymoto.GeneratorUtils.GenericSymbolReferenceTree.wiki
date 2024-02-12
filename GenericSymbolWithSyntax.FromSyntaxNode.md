@@ -1,5 +1,7 @@
 # GenericSymbolWithSyntax.FromSyntaxNode(SyntaxNode, SemanticModel, CancellationToken) Method
 
+## Definition
+
 Gets a new instance representing the given syntax node and its associated generic symbol.
 
 ````C#
