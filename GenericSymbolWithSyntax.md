@@ -14,7 +14,7 @@ public readonly struct GenericSymbolWithSyntax
 |----|----|
 | [GenericSymbolWithSyntax(IMethodSymbol, IdentifierNameSyntax)](GenericSymbolWithSyntax-Constructors#genericsymbolwithsyntaximethodsymbol-identifiernamesyntax) | Initializes a new instance of the **GenericSymbolWithSyntax** class with the specified symbol and syntax. |
 | [GenericSymbolWithSyntax(IMethodSymbol, InvocationExpressionSyntax)](GenericSymbolWithSyntax-Constructors#genericsymbolwithsyntaximethodsymbol-invocationexpressionsyntax) | Initializes a new instance of the **GenericSymbolWithSyntax** class with the specified symbol and syntax. |
-| [GenericSymbolWithSyntax(INamedTypeSymbol, GenericNameSyntax)](GenericSymbolWithSyntax-Constructors#genericsymbolswithsyntaxinamedtypesymbol-genericnamesyntax) | Initializes a new instance of the **GenericSymbolWithSyntax** class with the specified symbol and syntax. |
+| [GenericSymbolWithSyntax(INamedTypeSymbol, GenericNameSyntax)](GenericSymbolWithSyntax-Constructors#genericsymbolwithsyntaxinamedtypesymbol-genericnamesyntax) | Initializes a new instance of the **GenericSymbolWithSyntax** class with the specified symbol and syntax. |
 
 ## Fields
 
