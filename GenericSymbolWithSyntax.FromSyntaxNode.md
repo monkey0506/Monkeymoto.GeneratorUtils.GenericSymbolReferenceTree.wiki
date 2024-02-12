@@ -1,4 +1,4 @@
-# GenericSymbolWithSyntax.FromSyntaxNode Method
+# GenericSymbolWithSyntax.FromSyntaxNode(SyntaxNode, SemanticModel, CancellationToken) Method
 
 Gets a new instance representing the given syntax node and its associated generic symbol.
 
